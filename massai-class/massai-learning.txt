@@ -1,0 +1,13 @@
+there are many commands for commandline interface.
+We are going to to see what are the major commands 
+
+1. cd - to direct into the folde 
+2. ls - to view what are the files and folders are the directy 
+3. touch - to create file 
+4. mkdir - to create a folder 
+5. vim - to edit the file  ( i - edit after navigating to edit page, :w - to save the file, :wq - to save and exist the file ) 
+6. cp -  used to copy the file 
+7. mv - move the file to another folders and used for rename 
+8. rm - used to delete the file or folder , ask permission
+9. rm -r - used to delete with full confirmation, won't ask permission 
+
